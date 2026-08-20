@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "The Witcher 3",
+    "genero": "RPG",
+    "plataforma": "PC"
+  },
+  {
+    "id": 2,
+    "nome": "Elden Ring",
+    "genero": "Soulslike",
+    "plataforma": "PS5"
+  }
+]
